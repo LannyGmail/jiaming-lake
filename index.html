@@ -80,6 +80,8 @@ ul.tick{list-style:none;margin:14px 0 0;padding:0}
 ul.tick li{padding:7px 0 7px 30px;position:relative;border-top:1px dashed var(--line)}
 ul.tick li:first-child{border-top:none}
 ul.tick li::before{content:"";position:absolute;left:2px;top:13px;width:15px;height:15px;border:2px solid var(--accent);border-radius:4px}
+.alert-red{color:#c1121f;font-weight:900}
+@media (prefers-color-scheme: dark){ .alert-red{color:#ff7b72} }
 .photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .photos figure{margin:0}
 .photos img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:14px;border:1px solid var(--line)}
@@ -316,6 +318,7 @@ tr.total td{font-weight:900;border-top:2px solid var(--accent);border-bottom:non
 <section>
   <h2>爬山注意事項</h2>
   <ul class="tick">
+    <li class="alert-red">雙層的手套一定要帶著！早晚真的比較冷，清晨出發和入夜後手指最容易凍到沒知覺；內層保暖手套＋外層防水防風手套，兩層都帶，不要只帶一雙薄的。</li>
     <li><b>入山證：出發前兩週先申請。</b>出發前兩個禮拜一定要上網到警察局先申請入山證；1/1 帶著身分證到向陽派出所辦手續會比較快，再帶著身分證和許可證到登山口聽宣導課程，<b>登山口服務站現場登記 16:00 截止（2026 年 9 月資料，不是官方明文；官方服務站時間 07:00–17:00，梅山口管制 14:00 前進入、17:00 前離開）</b>，所以當天早一點出發、時間比較充裕。</li>
     <li><b>高山症是最大風險。</b>2,500m 以上任何人都可能發生。頭痛加上噁心、嘔吐、全身無力、失眠，就是急性高山症訊號，唯一解藥是立刻下降高度，不要逞強續爬。出發前可至旅遊醫學門診諮詢丹木斯等預防藥物。</li>
     <li><b>水：在向陽山屋裝滿。</b>嘉明湖山屋靠接雨水、冬季嚴重短缺，不要指望在那裡補水，也不要拿山屋的水洗臉擦身體。湖水禁止干擾取用。</li>
