@@ -163,7 +163,7 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
     <button class="tab-btn" role="tab" id="tab-day2" aria-controls="panel-day2" aria-selected="false" data-target="panel-day2">Day 2<small>1/2（六）嘉明湖</small></button>
     <button class="tab-btn" role="tab" id="tab-day3" aria-controls="panel-day3" aria-selected="false" data-target="panel-day3">Day 3<small>1/3（日）慶功</small></button>
     <button class="tab-btn" role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" data-target="panel-notes">天氣與注意<small>裝備清單</small></button>
-    <button class="tab-btn" role="tab" id="tab-packing" aria-controls="panel-packing" aria-selected="false" data-target="panel-packing">打包清單<small>38 項・可打勾</small></button>
+    <button class="tab-btn" role="tab" id="tab-packing" aria-controls="panel-packing" aria-selected="false" data-target="panel-packing">打包清單<small>53 項・可打勾</small></button>
   </div>
 </nav>
 
@@ -386,7 +386,7 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
     </ul>
   </div>
   <div class="pack-progress">
-    <div class="row"><span>打包進度</span><span id="pack-count">3 / 38 項 · 8%</span></div>
+    <div class="row"><span>打包進度</span><span id="pack-count">3 / 53 項 · 6%</span></div>
     <div class="pack-bar" role="progressbar" aria-label="打包進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pack-bar-wrap"><i id="pack-bar-fill"></i></div>
     <p class="note" id="pack-done-msg" hidden>全部打勾完成，可以安心出發了。</p>
   </div>
@@ -410,6 +410,7 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
       <li><label><input type="checkbox" data-key="charging" aria-label="充電線與行動電源"><span class="item-main"><span class="item-label">充電線與行動電源</span></span></label></li>
       <li><label><input type="checkbox" data-key="cash" aria-label="現金"><span class="item-main"><span class="item-label">現金</span></span></label></li>
       <li><label><input type="checkbox" data-key="medicine" aria-label="備藥"><span class="item-main"><span class="item-label">備藥</span><span class="item-note">個人常用藥、高山症備藥自己帶好。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="face-mask-optional" aria-label="口罩（可考慮）"><span class="item-main"><span class="item-label">口罩（可考慮）</span><span class="item-note">可考慮攜帶。</span></span></label></li>
     </ul>
   </div>
 
@@ -424,6 +425,7 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
       <li><label><input type="checkbox" data-key="warm-hat" aria-label="保暖帽"><span class="item-main"><span class="item-label">保暖帽</span></span></label></li>
       <li><label><input type="checkbox" data-key="neck-gaiter" aria-label="圍脖"><span class="item-main"><span class="item-label">圍脖</span></span></label></li>
       <li><label><input type="checkbox" data-key="warm-socks" aria-label="保暖襪"><span class="item-main"><span class="item-label">保暖襪</span></span></label></li>
+      <li><label><input type="checkbox" data-key="hand-warmers" aria-label="暖暖包"><span class="item-main"><span class="item-label">暖暖包</span><span class="item-note">手腳保暖。</span></span></label></li>
     </ul>
   </div>
 
@@ -440,6 +442,12 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
       <li><label><input type="checkbox" data-key="raincoat" aria-label="雨衣"><span class="item-main"><span class="item-label">雨衣</span></span></label></li>
       <li><label><input type="checkbox" data-key="water-bottle" aria-label="水壺"><span class="item-main"><span class="item-label">水壺</span></span></label></li>
       <li><label><input type="checkbox" data-key="trail-food" aria-label="行動糧"><span class="item-main"><span class="item-label">行動糧</span></span></label></li>
+      <li><label><input type="checkbox" data-key="backpack-rain-cover" aria-label="背包防水套"><span class="item-main"><span class="item-label">背包防水套</span><span class="item-note">下雨下雪背包不濕。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="summit-pack" aria-label="攻頂包"><span class="item-main"><span class="item-label">攻頂包</span><span class="item-note">Day 2 輕裝攻頂用。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="compact-umbrella" aria-label="輕便雨傘"><span class="item-main"><span class="item-label">輕便雨傘</span></span></label></li>
+      <li><label><input type="checkbox" data-key="thermos" aria-label="保溫瓶"><span class="item-main"><span class="item-label">保溫瓶</span><span class="item-note">裝熱水暖身。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="trash-bag" aria-label="塑膠袋（裝垃圾）"><span class="item-main"><span class="item-label">塑膠袋（裝垃圾）</span><span class="item-note">垃圾全部帶下山。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="waterproof-bag-clothes" aria-label="防水袋（裝衣服）"><span class="item-main"><span class="item-label">防水袋（裝衣服）</span><span class="item-note">衣服分裝防水、防濕。</span></span></label></li>
     </ul>
   </div>
 
@@ -449,7 +457,7 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
     <ul class="pack">
       <li><label><input type="checkbox" data-key="headlamp-batteries" aria-label="頭燈備用電池"><span class="item-main"><span class="item-label">頭燈備用電池</span></span></label></li>
       <li><label><input type="checkbox" data-key="enough-water" aria-label="足夠的水"><span class="item-main"><span class="item-label">足夠的水</span></span></label></li>
-      <li><label><input type="checkbox" data-key="day2-food" aria-label="行動糧"><span class="item-main"><span class="item-label">行動糧</span></span></label></li>
+      <li><label><input type="checkbox" data-key="day2-food" aria-label="行動糧"><span class="item-main"><span class="item-label">行動糧</span><span class="item-note">高熱量優先。</span></span></label></li>
       <li><label><input type="checkbox" data-key="day2-warm-layer" aria-label="保暖層"><span class="item-main"><span class="item-label">保暖層</span></span></label></li>
       <li><label><input type="checkbox" data-key="sunscreen" aria-label="防曬"><span class="item-main"><span class="item-label">防曬</span></span></label></li>
     </ul>
@@ -464,6 +472,13 @@ ul.pack li.highlight:not(.done) .item-note{color:#c1121f;font-weight:700}
       <li><label><input type="checkbox" data-key="lip-balm" aria-label="護唇膏"><span class="item-main"><span class="item-label">護唇膏</span><span class="item-note">高山乾燥、嘴唇和皮膚容易乾裂。</span></span></label></li>
       <li><label><input type="checkbox" data-key="earplugs" aria-label="耳塞"><span class="item-main"><span class="item-label">耳塞</span></span></label></li>
       <li><label><input type="checkbox" data-key="hut-warm-clothes" aria-label="保暖衣物"><span class="item-main"><span class="item-label">保暖衣物</span></span></label></li>
+      <li><label><input type="checkbox" data-key="food-hanging-bag" aria-label="厚塑膠袋＋勾環掛食物"><span class="item-main"><span class="item-label">厚塑膠袋＋勾環掛食物</span><span class="item-note">食物掛起來防動物。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="cup" aria-label="杯子"><span class="item-main"><span class="item-label">杯子</span></span></label></li>
+      <li><label><input type="checkbox" data-key="titanium-kettle-hand-warmer" aria-label="鈦壺（暖手）"><span class="item-main"><span class="item-label">鈦壺（暖手）</span><span class="item-note">燒熱水暖手。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="bowl-chopsticks" aria-label="碗筷"><span class="item-main"><span class="item-label">碗筷</span><span class="item-note">自備碗筷。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="slippers-car" aria-label="拖鞋（放車上）"><span class="item-main"><span class="item-label">拖鞋（放車上）</span><span class="item-note">下山換穿、放車上。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="playing-cards" aria-label="紙牌一副"><span class="item-main"><span class="item-label">紙牌一副</span><span class="item-note">山屋晚上娛樂。</span></span></label></li>
+      <li><label><input type="checkbox" data-key="sleeping-pills" aria-label="助眠藥"><span class="item-main"><span class="item-label">助眠藥</span><span class="item-note">山屋睡覺用。</span></span></label></li>
     </ul>
   </div>
 
